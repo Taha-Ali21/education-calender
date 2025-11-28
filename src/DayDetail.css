@@ -1,0 +1,242 @@
+.day-detail-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #667eea;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  padding: 0.5rem 0;
+  transition: color 0.2s;
+}
+
+.back-button:hover {
+  color: #5a6fd8;
+  text-decoration: underline;
+}
+
+.day-detail-container h2 {
+  color: #333;
+  margin-bottom: 2rem;
+  font-weight: 400;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 0.5rem;
+}
+
+.notes-section {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  padding: 2rem;
+}
+
+.empty-state p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.add-first-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #667eea;
+}
+
+.add-first-note:hover {
+  border-color: #667eea;
+  background: #f8f9ff;
+}
+
+.notes-list {
+  margin-bottom: 2rem;
+}
+
+.note-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s;
+}
+
+.note-item:hover {
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.note-item:last-child {
+  border-bottom: none;
+}
+
+.note-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.note-content {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.note-content.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.delete-note {
+  background: none;
+  border: none;
+  color: #ff4757;
+  cursor: pointer;
+  font-size: 1.5rem;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.delete-note:hover {
+  background: #ffeaea;
+}
+
+.add-note-section {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.note-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e1e5e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.note-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.add-note-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.add-note-btn:hover:not(:disabled) {
+  background: #5a6fd8;
+}
+
+.add-note-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.day-summary {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.day-summary h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.date-display {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  font-style: italic;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.summary-column {
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: #f8f9fa;
+  transition: transform 0.2s;
+}
+
+.summary-column:hover {
+  transform: translateY(-2px);
+}
+
+.summary-column h4 {
+  color: #666;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.count {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.completed-count {
+  color: #66bb6a;
+}
+
+.pending-count {
+  color: #ffa726;
+}
+
+@media (max-width: 768px) {
+  .day-detail-container {
+    padding: 1rem;
+  }
+  
+  .summary-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .add-note-section {
+    flex-direction: column;
+  }
+}
